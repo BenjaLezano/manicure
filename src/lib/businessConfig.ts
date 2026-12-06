@@ -14,7 +14,7 @@ export const businessConfig = {
     closedDays: [0], // 0 = Domingo
   },
   theme: {
-    primaryColor: "#eab308",
+    primaryColor: "#d97706", // Dorado/Ámbar con buen contraste sobre blanco (para estética/uñas podés usar "#e11d48")
     darkBg: "#09090b",
   }
 };
