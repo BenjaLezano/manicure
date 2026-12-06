@@ -1,6 +1,6 @@
 export const businessConfig = {
-  name: "Barbería El Club",
-  tagline: "Reservá tu turno en 30 segundos, sin esperas.",
+  name: "Manicure Studio",
+  tagline: "Semipermanente, kapping y soft gel. Reservá tu turno online en 30 segundos.",
   address: "Av. Principal 1234, Colón",
   whatsapp: "5492473560723",
   adminPassword: "administrador123",
@@ -14,7 +14,7 @@ export const businessConfig = {
     closedDays: [0], // 0 = Domingo
   },
   theme: {
-    primaryColor: "#d97706", // Dorado/Ámbar con buen contraste sobre blanco (para estética/uñas podés usar "#e11d48")
+    primaryColor: "#e11d48", // Rosa intenso ideal para manicura
     darkBg: "#09090b",
   }
 };
